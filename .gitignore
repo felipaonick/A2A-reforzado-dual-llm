@@ -1,0 +1,26 @@
+# Secretos y credenciales — NUNCA subir
+.env
+*.env
+!.env.example
+
+# Entornos virtuales
+.a2a_venv/
+.spikee_venv/
+venv/
+*.venv
+
+# Resultados de ejecuciones (se regeneran)
+workspace/results/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Sistema
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
